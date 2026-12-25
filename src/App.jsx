@@ -10,7 +10,6 @@ function App() {
       <Headers/>
       <h1>Homepage</h1>
       <Chatbot/>
-      <Contact/>
       <Footer/>
     </div>
   )
